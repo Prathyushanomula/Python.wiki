@@ -58,9 +58,10 @@ Question 3:
 In this, taking the two lists of students who are attending ‘python, and ‘web applications’ and prints the list of students who are attending only ‘python’ using subtraction rule.
 
 Code snippet:
-
+![](https://github.com/Prathyushanomula/Python/blob/master/python%20lab1/documentation/snip3.PNG)
 
 Output:
+
 
 Question 4:
 
