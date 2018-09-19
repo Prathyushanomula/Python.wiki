@@ -69,6 +69,7 @@ In this, we have taken 6 classes hospital, doctor, patient, clerk, nurse, book a
 
 Code snippet:
 ![](https://github.com/Prathyushanomula/Python/blob/master/python%20lab1/documentation/snip4.PNG)
+![](https://github.com/Prathyushanomula/Python/blob/master/python%20lab1/documentation/snip4-1.PNG)
 
 
 Output:
