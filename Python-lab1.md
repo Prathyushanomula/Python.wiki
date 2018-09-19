@@ -61,13 +61,14 @@ Code snippet:
 ![](https://github.com/Prathyushanomula/Python/blob/master/python%20lab1/documentation/snip3.PNG)
 
 Output:
-
+![](https://github.com/Prathyushanomula/Python/blob/master/python%20lab1/documentation/snip3op.PNG)
 
 Question 4:
 
 In this, we have taken 6 classes hospital, doctor, patient, clerk, nurse, book and also used __init__ constructor in all the classes. We took subclasses which inherits the main class hospital properties and calls the super class constructor and also used self in order to map the parameters. Used multiple inheritance for the class book by taking the classes patient and nurse. Finally, we defined the list and append the objects by creating instances of all the classes.
 
 Code snippet:
+
 
 Output:
 
