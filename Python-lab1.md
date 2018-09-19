@@ -22,8 +22,11 @@ In this lab assignment, we have worked on:
 ### Objectives:
 
 Applying dictionaries, arrays, and iterations in strings for finding the first non-repeated characters in the string.
+
 Applying splitting, reading, looping for the files in order to remove the content in file 1 which is inside file 2.
+
 Applying subtraction rule to get list of students in one class.
+
 Applying special built-in methods to create the Hospital Admission system
 
 ### Approaches:
@@ -89,5 +92,6 @@ Code snippet:
 ![](https://github.com/Prathyushanomula/Python/blob/master/python%20lab1/documentation/snip5.PNG)
 
 Output:
+
 ![](https://github.com/Prathyushanomula/Python/blob/master/python%20lab1/documentation/snip5op.PNG)
 
