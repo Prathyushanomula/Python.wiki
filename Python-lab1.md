@@ -5,6 +5,8 @@
 
 ### Partner 1: Archana Reddy Basani, Class ID: 5
 
+wiki link: !https://github.com/ArchanaBasani/Python-and-Deep-Learning/wiki/Lab-Assignment-1
+
 
 ### Partner 2: Sree Prathyusha Nomula, Class ID: 21
 
