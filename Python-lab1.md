@@ -34,3 +34,4 @@ We have downloaded the html webpage which contains a table and parsed it using b
 Question 1:
 
 We used dictionary to store the counts of each character in string input and then an array to store the orders of characters. We will iterate the array to check the first character whose count is 1 and returning the first character if it’s count is 1. If there are no repeated characters, it will automatically return no repeated characters in the string.
+![](https://github.com/Prathyushanomula/Python/blob/master/python%20lab1/documentation/snip1.PNG)
