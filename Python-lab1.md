@@ -74,6 +74,7 @@ Code snippet:
 ![](https://github.com/Prathyushanomula/Python/blob/master/python%20lab1/documentation/snip4-3.PNG)
 
 Output:
+![](https://github.com/Prathyushanomula/Python/blob/master/python%20lab1/documentation/snip4op.PNG)
 
 
 Question 5:
