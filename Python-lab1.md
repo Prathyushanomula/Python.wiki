@@ -2,7 +2,7 @@
 
 ###  Team ID: 5
 
-Partner's wiki link: https://github.com/ArchanaBasani/Python-and-Deep-Learning/wiki/Lab-Assignment-1
+### Partner's wiki link: https://github.com/ArchanaBasani/Python-and-Deep-Learning/wiki/Lab-Assignment-1
 
 ### Partner 1: Archana Reddy Basani, Class ID: 5
 
