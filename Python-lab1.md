@@ -48,7 +48,7 @@ file1WordsList = f.read().split()  and open it through the write access.
 And then we use looping file 1 list and check whether file 1 is present in file 2
 
 Code snippet:
-
+![](https://github.com/Prathyushanomula/Python/blob/master/python%20lab1/documentation/snip2.PNG)
 
 Output:
 
