@@ -84,7 +84,9 @@ In this, we are importing the url using request library and assign a link to the
 soup = BeautifulSoup(getLink,  "html.parser") and prints the header for the wiki page and goes to the table and collects data from the class and loop all elements in tr tags.
 
 Code snippet:
+![](https://github.com/Prathyushanomula/Python/blob/master/python%20lab1/documentation/snip5.PNG)
 
 Output:
+
 
 
