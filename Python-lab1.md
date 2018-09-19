@@ -1,15 +1,15 @@
-### Python Lab Assignment 1:
+# Python Lab Assignment 1:
 
-# Team ID: 5
-
-
-# Partner 1: Archana Reddy Basani, Class ID: 5
+###  Team ID: 5
 
 
-# Partner 2: Sree Prathyusha Nomula, Class ID: 21
+### Partner 1: Archana Reddy Basani, Class ID: 5
 
 
-# Introduction:
+### Partner 2: Sree Prathyusha Nomula, Class ID: 21
+
+
+### Introduction:
 In this lab assignment, we have worked on:
 1.	Searching a string and finding the first non-repeated characters in the string
 2.	Removing the content in file1 which is inside file2
