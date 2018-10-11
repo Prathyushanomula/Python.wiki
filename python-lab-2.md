@@ -6,8 +6,7 @@
 ### YouTube Link:
 
 
-### Introduction:
-
+Introduction:
 1.	Pick the iris dataset from the dataset sheet in the class sheet and plotting how many of each category is available in the dataset and also creating one prediction model used on Naïve bayes classification and evaluating the model.
 2.	Importing SVM classification by applying kernel ‘poly’ with degree 4 and kernel ‘rbf’ and reporting the accuracy of the best model.
 3.	Summarizing a text file by applying lemmatization on the words, bigrams on the text, calculating the word frequency, choosing top 5 bigrams that are repeated most.
