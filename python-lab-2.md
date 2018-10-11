@@ -36,6 +36,7 @@ We are loading the iris dataset and input output data. Then, we split the train 
 ### Question 3:
 
 After importing all the required imports, load the input file and read the data from the input file and then apply lemmetizer for each word and then print the bigram data from the input file and append each word in bigram to a list to calculate frequencies. Now, print the word frequency of bigram with top 5 repeated words.
+![](https://github.com/Prathyushanomula/Python/blob/master/python%20lab%202/documentation/u3_1.PNG)
 
 ### Question 4:
 
