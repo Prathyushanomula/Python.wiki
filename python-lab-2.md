@@ -23,6 +23,7 @@ Introduction:
 ### Question 1:
 
 In this analysis, dependent variable should be dichotomous and it’s probability or odds will be modeled based on the combination of predictors. Loading the iris datasets and fitting Naïve Bayes model to the data while making predictions based on X, Y and plotting using Matlib plot. Performing the cross validation by splitting the data and target in to training and testing sets. If int, random_state is the seed used by the random number generator. If float, test_size represents the proportion of the dataset to include in the test split and evaluating the model based on the testing data.
+![](https://github.com/Prathyushanomula/Python/blob/master/python%20lab%202/documentation/u1.PNG)
 
 ### Question 2:
 
