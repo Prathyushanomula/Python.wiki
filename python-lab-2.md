@@ -30,6 +30,8 @@ In this analysis, dependent variable should be dichotomous and it’s probabilit
 ### Question 2:
 
 We are loading the iris dataset and input output data. Then, we split the train and test data for both the kernels predict using predictions. Now, we will calculate the accuracy of the both kernel methods.
+![](https://github.com/Prathyushanomula/Python/blob/master/python%20lab%202/documentation/u3.PNG)
+
 
 ### Question 3:
 
