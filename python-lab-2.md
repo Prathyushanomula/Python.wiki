@@ -41,6 +41,6 @@ After importing all the required imports, load the input file and read the data 
 ### Question 4:
 
 We will import the data first and split the dataset into training and test set. Now, consider the neighbors and iterate through the neighbors and predict the value of Y for each X value.
-
+![](https://github.com/Prathyushanomula/Python/blob/master/python%20lab%202/documentation/u4.PNG)
 
 
