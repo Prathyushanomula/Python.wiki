@@ -24,4 +24,17 @@ Introduction:
 
 In this analysis, dependent variable should be dichotomous and it’s probability or odds will be modeled based on the combination of predictors. Loading the iris datasets and fitting Naïve Bayes model to the data while making predictions based on X, Y and plotting using Matlib plot. Performing the cross validation by splitting the data and target in to training and testing sets. If int, random_state is the seed used by the random number generator. If float, test_size represents the proportion of the dataset to include in the test split and evaluating the model based on the testing data.
 
+### Question 2:
+
+We are loading the iris dataset and input output data. Then, we split the train and test data for both the kernels predict using predictions. Now, we will calculate the accuracy of the both kernel methods.
+
+### Question 3:
+
+After importing all the required imports, load the input file and read the data from the input file and then apply lemmetizer for each word and then print the bigram data from the input file and append each word in bigram to a list to calculate frequencies. Now, print the word frequency of bigram with top 5 repeated words.
+
+### Question 4:
+
+We will import the data first and split the dataset into training and test set. Now, consider the neighbors and iterate through the neighbors and predict the value of Y for each X value.
+
+
 
