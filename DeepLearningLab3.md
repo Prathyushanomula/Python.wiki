@@ -11,9 +11,6 @@
 
 [link](https://www.youtube.com/watch?v=AnNA48WRqoY&feature=youtu.be&hd=1)
 
-![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n2.PNG)
-
-![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n3.PNG)
 
 ## Introduction:
 
@@ -31,6 +28,8 @@ Used RMSProp Optimizer, Adam Optimizer, GradientDescent Optimizer, Adagrad Optim
 ![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n2.PNG)
 
 ![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n3.PNG)
+
+![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n4.PNG)
 
 
 
