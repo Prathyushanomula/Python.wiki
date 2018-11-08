@@ -7,6 +7,10 @@
 1.	Sree Prathyusha Nomula, Class ID: 21
 2.	Archana Reddy Basani, Class ID: 5
 
+## YouTube Link:
+
+[link](https://www.youtube.com/watch?v=AnNA48WRqoY&feature=youtu.be&hd=1)
+
 ## Introduction:
 
 1.Implemented the linear regression with the dataset of our choice and showed the graph in tensor board and plotted the loss by changing the parameters.
