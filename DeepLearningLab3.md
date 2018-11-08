@@ -38,6 +38,6 @@ Checked the average loss using all the optimizer's and found that GradientOptimi
 
 ![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n5.PNG)
 
-
+![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n6.PNG)
 
 
