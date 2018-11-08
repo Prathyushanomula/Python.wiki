@@ -22,6 +22,8 @@
 1.Implemented linear regression with “Load Breast Cancer” dataset imported from sklearn datasets. Set seed value so that it generates some random values each time. Used sigmoid and reduced mean function to calculate the loss.
 Used RMSProp Optimizer, Adam Optimizer, GradientDescent Optimizer, Adagrad Optimizer for different learning rates and number of steps to evaluate the accuracy rate of the algorithm. 
 
+![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n1.PNG)
+
 2.Implemented the word embedding's with new text file and changed a few hyper-parameters like learning rate, no. of steps, embedding size, batch size.
 Checked the average loss using all the optimizer's and found that GradientOptimizer with learning rate 0.2, no. of steps 50 ,batch size 200 and embedding size 250 has less average loss.
 
