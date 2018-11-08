@@ -11,6 +11,10 @@
 
 [link](https://www.youtube.com/watch?v=AnNA48WRqoY&feature=youtu.be&hd=1)
 
+![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n2.PNG)
+
+
+
 ## Introduction:
 
 1.Implemented the linear regression with the dataset of our choice and showed the graph in tensor board and plotted the loss by changing the parameters.
