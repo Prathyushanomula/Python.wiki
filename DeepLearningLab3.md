@@ -1,14 +1,19 @@
-Deep Learning Lab3
-Team ID: 5
-Team Members:
+# Deep Learning Lab3
+
+## Team ID: 5
+
+## Team Members:
+
 1.	Sree Prathyusha Nomula, Class ID: 21
 2.	Archana Reddy Basani, Class ID: 5
 
-Introduction:
+## Introduction:
+
 1.Implemented the linear regression with the dataset of our choice and showed the graph in tensor board and plotted the loss by changing the parameters.
 2.Implemented the logistic regression with the dataset by changing the hyperparameters and reporting how the accuracy changes.
 
-Objective:
+## Objective:
+
 1.Implemented linear regression with “Load Breast Cancer” dataset imported from sklearn datasets. Set seed value so that it generates some random values each time. Used sigmoid and reduced mean function to calculate the loss.
 Used RMSProp Optimizer, Adam Optimizer, GradientDescent Optimizer, Adagrad Optimizer for different learning rates and number of steps to evaluate the accuracy rate of the algorithm. 
 2. Implemented the word embedding's with new text file and changed a few hyper-parameters like learning rate, no. of steps, embedding size, batch size.
