@@ -36,4 +36,8 @@ Used RMSProp Optimizer, Adam Optimizer, GradientDescent Optimizer, Adagrad Optim
 2.Implemented the word embedding's with new text file and changed a few hyper-parameters like learning rate, no. of steps, embedding size, batch size.
 Checked the average loss using all the optimizer's and found that GradientOptimizer with learning rate 0.2, no. of steps 50 ,batch size 200 and embedding size 250 has less average loss.
 
+![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n5.PNG)
+
+
+
 
