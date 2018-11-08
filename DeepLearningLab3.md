@@ -13,7 +13,7 @@
 
 ![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n2.PNG)
 
-
+![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n3.PNG)
 
 ## Introduction:
 
