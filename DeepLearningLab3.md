@@ -7,6 +7,10 @@
 1.	Sree Prathyusha Nomula, Class ID: 21
 2.	Archana Reddy Basani, Class ID: 5
 
+## Partner's wiki link:
+
+https://github.com/ArchanaBasani/Python-and-Deep-Learning/wiki/Deep-Learning-Lab-1
+
 ## YouTube Link:
 
 [link](https://www.youtube.com/watch?v=AnNA48WRqoY&feature=youtu.be&hd=1)
