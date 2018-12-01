@@ -29,17 +29,6 @@ Used RMSProp Optimizer, Adam Optimizer, GradientDescent Optimizer, Adagrad Optim
 
 
 
-
-![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n1.PNG)
-
-![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n2.PNG)
-
-![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n3.PNG)
-
-![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n4.PNG)
-
-
-
 2.Hyper parameter:
 
 Changing Optimizers
@@ -51,6 +40,9 @@ Loss is 0.535 Accuracy is 79.9 2. Learning rate = 0.01, No of steps = 400, Optim
 
 
 ![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n5.PNG)
+
+
+![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n4.PNG)
 
 ![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n6.PNG)
 
