@@ -35,16 +35,9 @@ Changing Optimizers
 
 1. Learning rate = 0.0001, No of steps = 400, Optimizer = AdagradOptimizer
 Loss is 0.615 Accuracy is 56.56 2. Learning rate = 0.0001, No of steps = 400, Optimizer=GradientDescentOptimizer Loss is 0.5294 Accuracy is 82.3 3. Learning rate = 0.0001, No of steps = 400, Optimizer = AdamOptimizer Loss is 0.5374 Accuracy is 79.7 4. Learning rate = 0.0001, No of steps = 400, Optimizer = RMSPropOptimizer Loss is 0.518 Accuracy is 85.2 Changing Learning Rate
+
 1.Learning rate = 0.001, No of steps = 400, Optimizer = AdagradOptimizer
 Loss is 0.535 Accuracy is 79.9 2. Learning rate = 0.01, No of steps = 400, Optimizer = AdagradOptimizer Loss is 0.522 Accuracy is 85.1 3. Learning rate = 0.1, No of steps = 400, Optimizer = AdagradOptimizer Loss is 0.69 Accuracy is 37.8
 
 
-![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n5.PNG)
-
-
-![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n4.PNG)
-
-![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n6.PNG)
-
-![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_1/Documentation/n7.PNG)
 
