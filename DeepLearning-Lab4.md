@@ -22,6 +22,9 @@ Text classification of CNN Model with a different test data. Change the hyper pa
 
 ![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_2/Documentation/Screenshot%20(14).png)
 
+![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_2/Documentation/Screenshot%20(15).png)
+
+
 
 
 
