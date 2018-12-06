@@ -20,4 +20,8 @@ In this assignment, we determine the model which gives more accuracy and less lo
 
 Text classification of CNN Model with a different test data. Change the hyper parameters and note down the accuracy. Here I'm observing the changes with respect to learning rate in the below cases. I observed that as the learning rate is decreasing Accuracy is increasing and loss is decreasing.
 
+![](https://github.com/Prathyushanomula/Python/blob/master/DeepLearning/deeplearninglab_2/Documentation/Screenshot%20(14).png)
+
+
+
 
